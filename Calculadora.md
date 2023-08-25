@@ -1,2 +1,1 @@
-# Calculadora
 Es un proyecto sencillo de una calculadora en una aplicación web en la cual se pueden realizar operaciones básicas como la suma, resta, multiplicación y división al igual de poder visualizar todas las operaciones realizadas anteriormente junto con su resultado y fecha de realización.
