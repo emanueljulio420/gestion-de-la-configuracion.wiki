@@ -1,5 +1,3 @@
-## Creación del artefacto
-
 Para la ejecución del proyecto en una maquina local se necesita una serie de pasos para la instalación y ejecución.
 
 ### Requisitos previos
